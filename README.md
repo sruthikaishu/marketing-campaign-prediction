@@ -42,3 +42,4 @@ python -m streamlit run app.py
 - revenue_model.pkl, profit_model.pkl – saved models
 - reg_columns.pkl, clf_columns.pkl – column lists used by the app
 - marketing_feature_engineered.csv – cleaned and feature-engineered data
+- - marketing_cleaned.csv – cleaned dataset
